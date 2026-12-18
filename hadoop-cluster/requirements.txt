@@ -1,0 +1,8 @@
+# Python Big Data stack for lab PCs (installed via pip3)
+pandas
+numpy
+pyarrow
+matplotlib
+scikit-learn
+jupyterlab
+pyspark==3.5.0

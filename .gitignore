@@ -1,0 +1,32 @@
+# Secrets & Local Environment
+.env
+.env.*
+*.pem
+*.key
+id_rsa
+id_ed25519
+
+# Large Datasets & Archives
+*.csv.gz
+*.tar.gz
+*.tgz
+*.zip
+*.parquet
+
+# Coursework Documents & Office Locks
+*.docx
+*.pdf
+~$*.docx
+~$*.xlsx
+*.tmp
+
+# Python / Spark / OS Artifacts
+__pycache__/
+*.py[cod]
+.venv/
+derby.log
+metastore_db/
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
